@@ -1,4 +1,4 @@
-# Bab 1: Catatan Statistik
+# Bab 1: Analisis Data
 
 ## Definisi
 

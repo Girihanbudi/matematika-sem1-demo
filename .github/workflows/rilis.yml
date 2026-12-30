@@ -1,0 +1,21 @@
+# CD: siapkan halaman rilis setiap kali ada tag versi, misalnya v1.0.0.
+name: Buat rilis
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  rilis:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Kemas catatan
+        run: zip -r catatan.zip catatan
+      - name: Buat rilis
+        run: gh release create "$GITHUB_REF_NAME" catatan.zip --generate-notes
+        env:
+          GH_TOKEN: ${{ github.token }}

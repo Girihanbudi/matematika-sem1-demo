@@ -1,4 +1,4 @@
-# Bab 2: Peluang
+# Bab 2: Peluang dan Simulasi Dadu
 
 ## Definisi
 

@@ -1,4 +1,4 @@
-# Bab 1: Analisis Data
+# Bab 1: Analisis Statistik Dasar
 
 ## Definisi
 

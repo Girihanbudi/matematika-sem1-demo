@@ -6,6 +6,10 @@ Catatan kuliah dan eksperimen kecil dengan Python.
 
 **Website:** https://girihanbudi.github.io/matematika-sem1-demo/
 
+## Tujuan
+
+Merapikan catatan matematika semester 1 dan mencoba rumusnya lewat program kecil.
+
 ## Isi
 
 | Catatan | Kode |

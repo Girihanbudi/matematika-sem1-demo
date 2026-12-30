@@ -16,7 +16,7 @@ Merapikan catatan matematika semester 1 dan mencoba rumusnya lewat program kecil
 | --- | --- |
 | [Bab 1: Statistik](catatan/bab-01-statistika.md) | [`statistika.py`](kode/statistika.py) |
 | [Bab 2: Peluang](catatan/bab-02-peluang.md) | [`dadu.py`](kode/dadu.py) |
-| [Bab 3: Fungsi](catatan/bab-03-fungsi.md) | |
+| [Bab 3: Fungsi](catatan/bab-03-fungsi.md) | [`grafik_fungsi.py`](kode/grafik_fungsi.py) |
 
 Eksperimen gabungan ada di [`analisis.ipynb`](analisis.ipynb). Datanya [sintetis](data/README.md).
 

@@ -4,6 +4,8 @@
 
 **Fungsi** memasangkan setiap input dengan tepat satu output.
 
+**Domain** adalah himpunan semua input. **Range** adalah himpunan semua output yang dihasilkan.
+
 ## Rumus
 
     f(x) = x^2

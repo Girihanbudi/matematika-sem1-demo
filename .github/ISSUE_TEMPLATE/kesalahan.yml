@@ -1,0 +1,15 @@
+name: Laporkan kesalahan
+description: Rumus, penjelasan, atau kode yang keliru
+labels: [bug]
+body:
+  - type: input
+    attributes:
+      label: Di mana letaknya?
+      placeholder: catatan/bab-01-statistika.md
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Apa yang salah, dan seharusnya bagaimana?
+    validations:
+      required: true

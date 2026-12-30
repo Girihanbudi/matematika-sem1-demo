@@ -1,0 +1,15 @@
+name: Tugas atau ide
+description: Pekerjaan baru untuk catatan atau kode
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: Apa yang perlu dikerjakan?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Hasil yang diharapkan
+      description: Bagaimana kita tahu tugas ini selesai?
+    validations:
+      required: true

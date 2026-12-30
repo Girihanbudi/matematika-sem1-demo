@@ -1,0 +1,24 @@
+# CI: jalankan tes setiap kali ada PR atau perubahan di main.
+name: Tes
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tes:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ambil isi repository
+        uses: actions/checkout@v7
+      - name: Siapkan Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Jalankan tes
+        run: python -m unittest -v

@@ -6,7 +6,9 @@
 
 ## Rumus
 
-    rata-rata = jumlah / 3
+    rata-rata = jumlah / n
+
+Di sini `n` adalah banyaknya data.
 
 ## Contoh
 

@@ -30,3 +30,4 @@ python -m unittest     # semua tes
 ```
 
 Ingin ikut menulis? Baca [CONTRIBUTING.md](CONTRIBUTING.md).
+Pemateri dapat memakai [PANDUAN-DEMO.md](PANDUAN-DEMO.md).
